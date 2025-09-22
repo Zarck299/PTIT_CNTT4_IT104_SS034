@@ -1,5 +1,5 @@
 import { createStore, combineReducers } from "redux";
-import { studentReducer } from "../store/reducer/studentReducer";
+import { studentReducer } from "./reducer/studentReducer";
 
 const rootReducer = combineReducers({
   student: studentReducer,
